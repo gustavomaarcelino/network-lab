@@ -13,7 +13,7 @@ client_socket.connect(("127.0.0.1", 5000))
 while True:
     message: str = input("You: ")
 
-    if message.lower() == "exit":
+    if message.lower().strip() == "exit":
         break
 
     client_socket.sendall((message + "\n").encode("utf-8"))
